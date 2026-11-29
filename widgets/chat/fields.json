@@ -1,0 +1,118 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Window title",
+  "value": "chat.log",
+  "group": "Chat"
+ },
+ "maxMessages": {
+  "type": "slider",
+  "label": "Messages shown",
+  "value": 10,
+  "min": 1,
+  "max": 25,
+  "step": 1,
+  "group": "Chat"
+ },
+ "lifetime": {
+  "type": "number",
+  "label": "Hide after (seconds, 0: never)",
+  "value": 0,
+  "min": 0,
+  "max": 600,
+  "group": "Chat"
+ },
+ "hideCommands": {
+  "type": "checkbox",
+  "label": "Hide commands (!…)",
+  "value": true,
+  "group": "Chat"
+ },
+ "hideUsers": {
+  "type": "text",
+  "label": "Hide these names (bots)",
+  "value": "",
+  "group": "Chat"
+ },
+ "showTime": {
+  "type": "checkbox",
+  "label": "Timestamps",
+  "value": true,
+  "group": "Chat"
+ },
+ "showPlatform": {
+  "type": "checkbox",
+  "label": "Platform icons",
+  "value": true,
+  "group": "Chat"
+ },
+ "showBadges": {
+  "type": "checkbox",
+  "label": "Role tags",
+  "value": true,
+  "group": "Chat"
+ },
+ "ownColours": {
+  "type": "checkbox",
+  "label": "Viewers' own name colours",
+  "value": false,
+  "group": "Chat"
+ },
+ "emptyText": {
+  "type": "text",
+  "label": "When empty",
+  "value": "waiting for chat...",
+  "group": "Chat"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Phosphor colour",
+  "value": "#5CFF8F",
+  "group": "Look"
+ },
+ "scanlines": {
+  "type": "checkbox",
+  "label": "Scanlines",
+  "value": true,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Window opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "typingSpeed": {
+  "type": "slider",
+  "label": "Typing speed (characters per second)",
+  "value": 40,
+  "min": 10,
+  "max": 120,
+  "step": 5,
+  "group": "Terminal"
+ },
+ "prompt": {
+  "type": "text",
+  "label": "Prompt",
+  "value": "~/stream $",
+  "group": "Terminal"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

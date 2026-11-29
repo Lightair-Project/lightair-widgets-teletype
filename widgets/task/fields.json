@@ -1,0 +1,99 @@
+{
+ "task": {
+  "type": "text",
+  "label": "Current task",
+  "value": "Fix the tile-cache eviction bug",
+  "group": "Task"
+ },
+ "next": {
+  "type": "text",
+  "label": "Up next",
+  "value": "write the regression test",
+  "group": "Task"
+ },
+ "nextLabel": {
+  "type": "text",
+  "label": "Next prefix",
+  "value": "next:",
+  "group": "Task"
+ },
+ "file": {
+  "type": "text",
+  "label": "Window title",
+  "value": "task.md",
+  "group": "Task"
+ },
+ "command": {
+  "type": "text",
+  "label": "Command line",
+  "value": "cat current-task",
+  "group": "Task"
+ },
+ "startedLabel": {
+  "type": "text",
+  "label": "Started label",
+  "value": "started",
+  "group": "Task"
+ },
+ "advance": {
+  "type": "button",
+  "label": "Mark done (promote next)",
+  "group": "Task"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset from settings",
+  "group": "Task"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Phosphor colour",
+  "value": "#5CFF8F",
+  "group": "Look"
+ },
+ "scanlines": {
+  "type": "checkbox",
+  "label": "Scanlines",
+  "value": true,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Window opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "typingSpeed": {
+  "type": "slider",
+  "label": "Typing speed (characters per second)",
+  "value": 40,
+  "min": 10,
+  "max": 120,
+  "step": 5,
+  "group": "Terminal"
+ },
+ "prompt": {
+  "type": "text",
+  "label": "Prompt",
+  "value": "~/stream $",
+  "group": "Terminal"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

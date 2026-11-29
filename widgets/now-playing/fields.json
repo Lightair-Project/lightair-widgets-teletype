@@ -1,0 +1,77 @@
+{
+ "label": {
+  "type": "text",
+  "label": "Status label",
+  "value": "playing",
+  "group": "Now playing"
+ },
+ "showAlbum": {
+  "type": "checkbox",
+  "label": "Show album",
+  "value": true,
+  "group": "Now playing"
+ },
+ "hideWhenStopped": {
+  "type": "checkbox",
+  "label": "Hide when nothing plays",
+  "value": true,
+  "group": "Now playing"
+ },
+ "idle": {
+  "type": "text",
+  "label": "When nothing plays",
+  "value": "nothing playing",
+  "group": "Now playing"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Phosphor colour",
+  "value": "#5CFF8F",
+  "group": "Look"
+ },
+ "scanlines": {
+  "type": "checkbox",
+  "label": "Scanlines",
+  "value": true,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Window opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "typingSpeed": {
+  "type": "slider",
+  "label": "Typing speed (characters per second)",
+  "value": 40,
+  "min": 10,
+  "max": 120,
+  "step": 5,
+  "group": "Terminal"
+ },
+ "prompt": {
+  "type": "text",
+  "label": "Prompt",
+  "value": "~/stream $",
+  "group": "Terminal"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

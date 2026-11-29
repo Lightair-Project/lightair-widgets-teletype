@@ -1,0 +1,109 @@
+{
+ "repo": {
+  "type": "text",
+  "label": "Repository (owner/name)",
+  "value": "kitsune/lantern-vm",
+  "group": "Repository"
+ },
+ "title": {
+  "type": "text",
+  "label": "Window title",
+  "value": "repo.stat",
+  "group": "Repository"
+ },
+ "refreshMinutes": {
+  "type": "slider",
+  "label": "Refresh every (minutes)",
+  "value": 5,
+  "min": 1,
+  "max": 60,
+  "step": 1,
+  "group": "Repository"
+ },
+ "starsLabel": {
+  "type": "text",
+  "label": "Stars label",
+  "value": "stars",
+  "group": "Labels"
+ },
+ "issuesLabel": {
+  "type": "text",
+  "label": "Issues label",
+  "value": "issues",
+  "group": "Labels"
+ },
+ "forksLabel": {
+  "type": "text",
+  "label": "Forks label",
+  "value": "forks",
+  "group": "Labels"
+ },
+ "commitLabel": {
+  "type": "text",
+  "label": "Commit label",
+  "value": "commit",
+  "group": "Labels"
+ },
+ "openLabel": {
+  "type": "text",
+  "label": "Open suffix",
+  "value": "open",
+  "group": "Labels"
+ },
+ "refresh": {
+  "type": "button",
+  "label": "Refresh now",
+  "group": "Repository"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Phosphor colour",
+  "value": "#5CFF8F",
+  "group": "Look"
+ },
+ "scanlines": {
+  "type": "checkbox",
+  "label": "Scanlines",
+  "value": true,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Window opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "typingSpeed": {
+  "type": "slider",
+  "label": "Typing speed (characters per second)",
+  "value": 40,
+  "min": 10,
+  "max": 120,
+  "step": 5,
+  "group": "Terminal"
+ },
+ "prompt": {
+  "type": "text",
+  "label": "Prompt",
+  "value": "~/stream $",
+  "group": "Terminal"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

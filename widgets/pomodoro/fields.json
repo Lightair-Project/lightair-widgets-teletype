@@ -1,0 +1,127 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Window title",
+  "value": "pomodoro",
+  "group": "Pomodoro"
+ },
+ "focusMinutes": {
+  "type": "number",
+  "label": "Focus length (minutes)",
+  "value": 25,
+  "min": 1,
+  "max": 120,
+  "group": "Pomodoro"
+ },
+ "breakMinutes": {
+  "type": "number",
+  "label": "Break length (minutes)",
+  "value": 5,
+  "min": 1,
+  "max": 60,
+  "group": "Pomodoro"
+ },
+ "rounds": {
+  "type": "number",
+  "label": "Rounds per set",
+  "value": 4,
+  "min": 1,
+  "max": 12,
+  "group": "Pomodoro"
+ },
+ "focusLabel": {
+  "type": "text",
+  "label": "Focus label",
+  "value": "focus",
+  "group": "Labels"
+ },
+ "breakLabel": {
+  "type": "text",
+  "label": "Break label",
+  "value": "break",
+  "group": "Labels"
+ },
+ "roundLabel": {
+  "type": "text",
+  "label": "Round label",
+  "value": "round",
+  "group": "Labels"
+ },
+ "autoAdvance": {
+  "type": "checkbox",
+  "label": "Start next phase automatically",
+  "value": true,
+  "group": "Pomodoro"
+ },
+ "start": {
+  "type": "button",
+  "label": "Start",
+  "group": "Controls"
+ },
+ "pause": {
+  "type": "button",
+  "label": "Pause",
+  "group": "Controls"
+ },
+ "skip": {
+  "type": "button",
+  "label": "Next phase",
+  "group": "Controls"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset",
+  "group": "Controls"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Phosphor colour",
+  "value": "#5CFF8F",
+  "group": "Look"
+ },
+ "scanlines": {
+  "type": "checkbox",
+  "label": "Scanlines",
+  "value": true,
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Window opacity",
+  "value": 90,
+  "min": 40,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "typingSpeed": {
+  "type": "slider",
+  "label": "Typing speed (characters per second)",
+  "value": 40,
+  "min": 10,
+  "max": 120,
+  "step": 5,
+  "group": "Terminal"
+ },
+ "prompt": {
+  "type": "text",
+  "label": "Prompt",
+  "value": "~/stream $",
+  "group": "Terminal"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

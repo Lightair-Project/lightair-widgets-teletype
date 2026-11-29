@@ -1,0 +1,52 @@
+{
+ "id": "io.github.lightair-project.teletype",
+ "name": "Teletype",
+ "version": "1.0.0",
+ "lightair": ">=1.1 <2",
+ "licence": "MIT AND OFL-1.1",
+ "author": "Lightair",
+ "description": "A terminal look for coding and dev streams: chat as a log, alerts as command output that types itself out, an events log, a goal, a current-task card, a repository's stars and issues, a pomodoro and a now-playing status line, in phosphor green or amber on black with a blinking cursor.",
+ "platforms": [
+  "macos",
+  "windows",
+  "ios",
+  "android"
+ ],
+ "contents": [
+  {
+   "kind": "widget",
+   "path": "widgets/alerts"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/chat"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/recent"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/goal"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/task"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/repo"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/pomodoro"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/now-playing"
+  }
+ ],
+ "permissions": [
+  "network:api.github.com"
+ ]
+}
