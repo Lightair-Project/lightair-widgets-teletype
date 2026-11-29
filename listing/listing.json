@@ -1,0 +1,6 @@
+{
+ "description": "A terminal look for coding and dev streams: chat as a log, alerts as command output that types itself out, an events log, a goal, a current-task card, a repository's stars and issues, a pomodoro and a now-playing status line, in phosphor green or amber on black with a blinking cursor.",
+ "links": {
+  "source": "https://github.com/Lightair-Project/lightair-widgets-teletype"
+ }
+}
